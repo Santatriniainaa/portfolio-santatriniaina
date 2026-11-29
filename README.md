@@ -114,7 +114,7 @@
 |---|---|
 | **Applications web et desktop** | Interfaces Angular / JavaFX, API REST avec Spring Boot / FastAPI et bases de données PostgreSQL / MySQL. |
 | **IoT et systèmes embarqués** | Prototypage Arduino / ESP32, intégration de capteurs et solutions connectées. |
-| **Cloud et DevOps** | Conteneurisation Docker, pipelines CI/CD, administration Linux et déploiement. |
+| **Architecture Cloud et DevOps** | Conteneurisation Docker, pipelines CI/CD, administration Linux et déploiement. |
 
 ---
 
