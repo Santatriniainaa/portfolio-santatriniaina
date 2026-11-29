@@ -18,56 +18,74 @@ Actuellement en fin de **Master II en Électronique** à l’École Supérieure 
 
 ## Stack technique
 
-### Language de programmation 
+### Langages
 ![Java](https://img.shields.io/badge/-Java-007396?logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?logo=cplusplus&logoColor=white)
 
-### Framework
+### Frameworks
+![JavaFX](https://img.shields.io/badge/-JavaFX-ED1C24)
 ![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?logo=springboot&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white)
 ![Angular](https://img.shields.io/badge/-Angular-DD0031?logo=angular&logoColor=white)
 
-### Gestion base de données 
+### Architecture logicielle
+![Hexagonale](https://img.shields.io/badge/-Hexagonale-2563EB)
+![Microservices](https://img.shields.io/badge/-Microservices-0891B2)
+![Modulaire](https://img.shields.io/badge/-Modulaire-7C3AED)
+![En couches](https://img.shields.io/badge/-En%20couches-475569)
+
+### Bases de données
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white)
 ![SQLite](https://img.shields.io/badge/-SQLite-003B57?logo=sqlite&logoColor=white)
 
-### Développements
+### Outils de développement
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black)
 ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
 ![Postman](https://img.shields.io/badge/-Postman-FF6C37?logo=postman&logoColor=white)
 ![Grafana](https://img.shields.io/badge/-Grafana-F46800?logo=grafana&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
 
-### Managements
+### Cloud
+![GCP](https://img.shields.io/badge/-GCP-4285F4?logo=googlecloud&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/-Cloudinary-3448C5?logo=cloudinary&logoColor=white)
+
+### Gestion de projet & collaboration
 ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)
 ![Bitbucket](https://img.shields.io/badge/-Bitbucket-0052CC?logo=bitbucket&logoColor=white)
-![GitLab](https://img.shields.io/badge/-GitLab-FC6D26?logo=gitlab&logoColor=white)
 ![Jira](https://img.shields.io/badge/-Jira-0052CC?logo=jira&logoColor=white)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)
+![GitLab](https://img.shields.io/badge/-GitLab-FC6D26?logo=gitlab&logoColor=white)
+<kbd><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/microsoft-teams.svg" alt="" width="14" height="14" /> Teams</kbd>
 
 ### Design
 ![Adobe Illustrator](https://img.shields.io/badge/-Adobe%20Illustrator-FF9A00?logo=adobeillustrator&logoColor=white)
 ![Canva](https://img.shields.io/badge/-Canva-00C4CC?logo=canva&logoColor=white)
 ![Blender](https://img.shields.io/badge/-Blender-F5792A?logo=blender&logoColor=white)
 
-### Intelligence Artificielle
-![Claude](https://img.shields.io/badge/-Claude-D97757?logo=anthropic&logoColor=white)
-
-
 ### Électronique & IoT
 ![Arduino](https://img.shields.io/badge/-Arduino-00979D?logo=arduino&logoColor=white)
 ![ESP32](https://img.shields.io/badge/-ESP32-E7352C)
+![PIC](https://img.shields.io/badge/-PIC-64748B)
+![Capteur](https://img.shields.io/badge/-Capteur-0F766E)
 ![KiCad](https://img.shields.io/badge/-KiCad-314CB6?logo=kicad&logoColor=white)
-![Proteus](https://img.shields.io/badge/-Proteus-FF6B6B)
+![Proteus](https://img.shields.io/badge/-Proteus-FF6B6B?logo=proteus&logoColor=white)
+
+### Robotique
+![ROS2](https://img.shields.io/badge/-ROS2-22314E?logo=ros&logoColor=white)
+![GAZEBO](https://img.shields.io/badge/-GAZEBO-F58220)
+![RVIZ](https://img.shields.io/badge/-RVIZ-4B5563)
+
+### Intelligence artificielle
+![Claude Code](https://img.shields.io/badge/-Claude%20Code-D97757?logo=anthropic&logoColor=white)
 
 ### Autres
-![Scrum](https://img.shields.io/badge/-Scrum-6DB33F?logoColor=white)
-![Kanban](https://img.shields.io/badge/-Kanban-0052CC?logo=trello&logoColor=white)
-![UX/UI](https://img.shields.io/badge/-UX%2FUI-FF4088?logo=figma&logoColor=white)
-![REST API](https://img.shields.io/badge/-REST%20API-009688?logo=fastapi&logoColor=white)
+![Agile](https://img.shields.io/badge/-Agile%20(Scrum%2C%20Kanban)-6DB33F)
+![API REST](https://img.shields.io/badge/-API%20REST-009688)
+![SLAM](https://img.shields.io/badge/-SLAM-2563EB)
+![UX/UI](https://img.shields.io/badge/-UX%2FUI-FF4088)
 
 ---
 

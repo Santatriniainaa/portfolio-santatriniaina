@@ -132,14 +132,12 @@ const I18N = {
         'services.devops.item3': 'Configuration and deployment',
 
         'contact.label': '06 — Contact',
-        'contact.title': "Let's discuss your project.",
-        'contact.intro': 'Open to internship and project opportunities.',
+        'contact.title': "Let's talk about your project.",
         'contact.email': 'Email',
         'contact.emailHref': 'mailto:santatriniainaraz080@gmail.com?subject=Portfolio%20contact%20request',
         'contact.location': 'Location',
         'contact.locationValue': 'Antananarivo, Madagascar',
-        'contact.available': 'Available for internships and project work',
-        'contact.responseTime': 'Response within 48 business hours',
+        'contact.available': 'Available for an internship, project, or collaboration',
         'form.title': 'Send a message',
         'form.emailSubject': 'New message from the portfolio',
         'form.name': 'Name',
@@ -149,14 +147,8 @@ const I18N = {
         'form.send': 'Send',
         'form.note': 'Your data remains confidential and will never be shared.',
 
-        'footer.role': 'Electronics student & Full Stack developer · IoT · DevOps',
-        'footer.location': 'Antananarivo, Madagascar',
-        'footer.nav': 'Navigation',
-        'footer.reach': 'Get in touch',
-        'footer.downloadCv': 'Download CV',
-        'footer.social': 'Socials',
+        'contact.socials': 'Social profiles',
         'footer.rights': 'All rights reserved.',
-        'footer.built': 'Designed and developed with care in Antananarivo.',
     },
 };
 
