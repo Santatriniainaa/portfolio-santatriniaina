@@ -145,7 +145,7 @@ const I18N = {
         'form.subject': 'Subject',
         'form.message': 'Message',
         'form.send': 'Send',
-        'form.note': 'Your message will be sent through Web3Forms to handle your request.',
+        'form.note': 'Your information remains confidential.',
 
         'contact.socials': 'Social profiles',
         'footer.rights': 'All rights reserved.',
