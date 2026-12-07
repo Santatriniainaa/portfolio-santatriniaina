@@ -102,9 +102,9 @@
 
 ## Formations techniques
 
-- **Linux Essentials** — LPI *(en cours)*
 - **Cloud & DevOps** — CODEKO *(certifié)*
-- **Spring Boot** — Apprentissage autodidacte
+- **Linux Essentials** — LPI *(en cours)*
+- **Spring Boot** — Autodidacte *(Youtube,Coddy.tech,IA)*
 
 ---
 
