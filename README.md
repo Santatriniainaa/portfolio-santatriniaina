@@ -124,9 +124,9 @@
 |---|---|
 | ✉ Email | [santatriniainaraz080@gmail.com](mailto:santatriniainaraz080@gmail.com) |
 | 💬 WhatsApp | [+261 34 63 953 06](https://wa.me/261346395306) |
-| 🌐 GitHub | [@Santatriniainaa](https://github.com/Santatriniainaa) |
-| 💼 LinkedIn | [Santatriniaina Razafindrakoto](https://www.linkedin.com/in/santatriniaina-razafindrakoto-baa87028b/) |
-| 📘 Facebook | [santatra.ny.aina](https://www.facebook.com/santatra.ny.aina.589892/) |
+| 🌐 GitHub | [Santatriniainaa](https://github.com/Santatriniainaa) |
+| 💼 LinkedIn | [Santatriniaina RAZAFINDRAKOTO](https://www.linkedin.com/in/santatriniaina-razafindrakoto-baa87028b/) |
+| 📘 Facebook | [Santatra Ny Aina](https://www.facebook.com/santatra.ny.aina.589892/) |
 | 📍 Localisation | Antananarivo, Madagascar |
 
 ---
