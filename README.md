@@ -3,7 +3,7 @@
 > Étudiant en Master II en électronique · Antananarivo, Madagascar
 
 [![GitHub](https://img.shields.io/badge/GitHub-Santatriniainaa-181717?logo=github&logoColor=white)](https://github.com/Santatriniainaa)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profil-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/santatriniaina-razafindrakoto-baa87028b/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profil-0A66C2?logo=linkedin&logoColor=white)](www.linkedin.com/in/santatriniaina-razafindrakoto)
 [![Facebook](https://img.shields.io/badge/Facebook-Profile-1877F2?logo=facebook&logoColor=white)](https://www.facebook.com/santatra.ny.aina.589892/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-+261%2034%2063%2095%2030%206-25D366?logo=whatsapp&logoColor=white)](https://wa.me/261346395306)
 [![Email](https://img.shields.io/badge/Email-santatriniainaraz080%40gmail.com-3b82f6?logo=gmail&logoColor=white)](mailto:santatriniainaraz080@gmail.com)
@@ -13,7 +13,7 @@
 
 ## À propos
 
-Étudiant en **Master II en électronique** à l’École Supérieure Polytechnique d’Antananarivo, après y avoir obtenu une Licence en électronique, je travaille à l’intersection des systèmes embarqués et des plateformes logicielles modernes.
+En fin d'étude **Master II en électronique** à l’École Supérieure Polytechnique d’Antananarivo, après y avoir obtenu une Licence en électronique, je travaille à l’intersection des systèmes embarqués et des plateformes logicielles modernes.
 
 ---
 
